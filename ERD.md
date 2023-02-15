@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/75709176/218653094-8a762b1c-f015-4214-87a0-ab7c71c17a1d.png)   
 ## 개념적 설계
-- [1차](https://github.com/KTH-96/numble_banking_server/wiki/ERD-%EA%B0%9C%EB%85%90%EC%A0%81-%EC%84%A4%EA%B3%84-1%EC%B0%A8)
+<img width="1059" alt="Screenshot 2023-02-14 at 3 11 52 PM" src="https://user-images.githubusercontent.com/75709176/218654120-ce6d3a2c-dd5b-49f1-80b8-a4620a0673f5.png">   
 
 ## 논리적 설계
-- [1차](https://github.com/KTH-96/numble_banking_server/wiki/ERD-%EB%85%BC%EB%A6%AC%EC%A0%81-%EC%84%A4%EA%B3%84-1%EC%B0%A8)
+<img width="868" alt="Screenshot 2023-02-14 at 3 59 04 PM" src="https://user-images.githubusercontent.com/75709176/218662743-21a2738a-d8ab-4b65-87e4-38aadce98ff7.png">
