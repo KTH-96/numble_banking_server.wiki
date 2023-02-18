@@ -1,6 +1,11 @@
 ![image](https://user-images.githubusercontent.com/75709176/218653094-8a762b1c-f015-4214-87a0-ab7c71c17a1d.png)   
 ## 개념적 설계
+### 1차
 <img width="1059" alt="Screenshot 2023-02-14 at 3 11 52 PM" src="https://user-images.githubusercontent.com/75709176/218654120-ce6d3a2c-dd5b-49f1-80b8-a4620a0673f5.png">   
+
+### 2차
+<img width="1098" alt="Screenshot 2023-02-19 at 1 17 00 AM" src="https://user-images.githubusercontent.com/75709176/219876439-af7a327e-4d81-4736-8837-ffa8ed796604.png">
+
 
 ## 논리적 설계
 <img width="868" alt="Screenshot 2023-02-14 at 3 59 04 PM" src="https://user-images.githubusercontent.com/75709176/218662743-21a2738a-d8ab-4b65-87e4-38aadce98ff7.png">
